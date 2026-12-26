@@ -117,6 +117,6 @@ This project demonstrates backend authentication, authorization, database integr
 
 ## Author
 
-Jeevarathinam P
+Abinaya Shree C
 
 Backend Development Intern – Prodigy InfoTech
