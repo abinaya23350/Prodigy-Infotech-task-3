@@ -4,7 +4,6 @@
 
 **Task:** 03 – Authentication and Authorization
 
-**Developer:** Jeevarathinam P
 
 ## Project Overview
 
